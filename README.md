@@ -47,7 +47,7 @@ Práctica de sistemas empotrados sobre el microcontrolador LPC2378. A partir del
 | :-- | :-- |
 | [Sistemas operativos](https://github.com/EnriqueB938/SO) | Procesos, señales, hilos POSIX, mutex y semáforos en C |
 | [Administración de sistemas](https://github.com/EnriqueB938/PAS) | Scripts de Bash para gestionar ficheros y analizar texto y registros |
-| [Bases de datos](https://github.com/EnriqueB938/BD) | Diseño de tablas, consultas con agregación y cursores en SQL |
+| [Bases de datos](https://github.com/EnriqueB938/BD) | Consultas SQL con agregación y subconsultas, y bloques PL/SQL con cursores |
 
 ## Qué aporto
 
