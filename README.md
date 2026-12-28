@@ -31,7 +31,7 @@ Aplicación de escritorio para Windows que ayuda a preparar partidos de La Liga:
 - **Pizarra táctica en 3D** y editor para dibujar sobre vídeos de partidos.
 - **Pruebas automáticas** y generación del ejecutable con GitHub Actions en cada cambio.
 
-### [Refugio de animales]
+### [Refugio de animales](https://github.com/EnriqueB938/Practicas-PW)
 
 Aplicación web y API REST para gestionar los animales, las adopciones, el personal y las visitas escolares de un refugio. Proyecto universitario en un equipo de cuatro personas.
 
