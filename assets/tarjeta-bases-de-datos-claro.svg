@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 190" role="img" aria-labelledby="t">
+<title id="t">Bases de datos. Consultas y bloques PL/SQL sobre un sistema de encuestas electorales.</title>
+<rect x="1" y="1" width="498" height="188" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="28" y="49" font-size="25" font-weight="700" fill="#14202E">Bases de datos</text><path d="M458 34h12v12M470 34l-14 14" fill="none" stroke="#526070" stroke-width="2"/>
+<g font-size="18.5" fill="#526070"><text x="28" y="85">Consultas y bloques PL/SQL sobre un</text><text x="28" y="111">sistema de encuestas electorales.</text></g><rect x="28" y="138" width="79" height="28" rx="6" fill="#E3EDF8"/><text x="68" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">Oracle</text><rect x="115.19999999999999" y="138" width="52" height="28" rx="6" fill="#E3EDF8"/><text x="141" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">SQL</text><rect x="174.79999999999998" y="138" width="79" height="28" rx="6" fill="#E3EDF8"/><text x="214" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">PL/SQL</text></g>
+</svg>

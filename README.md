@@ -10,7 +10,16 @@ Estudio 3.º de Ingeniería Informática y construyo software en distintos nivel
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ver_perfil-0B5CAD?style=flat-square)](https://www.linkedin.com/in/enrique-b%C3%A1ez-galeras-b56278395/)
 [![Correo](https://img.shields.io/badge/Correo-Escribir-24364B?style=flat-square)](mailto:enbagale@gmail.com)
 
-## Proyectos destacados
+## Proyectos
+
+<p>
+<a href="#futanalists"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-futanalists-oscuro.svg"><img src="assets/tarjeta-futanalists-claro.svg" alt="FutAnalists. Análisis y preparación de partidos de La Liga, con pizarra táctica en 3D." width="418"></picture></a>
+<a href="https://github.com/EnriqueB938/Smart-Fridge-NFC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-smart-fridge-oscuro.svg"><img src="assets/tarjeta-smart-fridge-claro.svg" alt="Smart-Fridge-NFC. Lista de la compra compartida que se abre con una etiqueta NFC." width="418"></picture></a>
+<a href="https://github.com/EnriqueB938/Practicas-SE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-sistemas-empotrados-oscuro.svg"><img src="assets/tarjeta-sistemas-empotrados-claro.svg" alt="Sistemas empotrados. API de temporizadores en C para un microcontrolador ARM7." width="418"></picture></a>
+<a href="https://github.com/EnriqueB938/SO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-sistemas-operativos-oscuro.svg"><img src="assets/tarjeta-sistemas-operativos-claro.svg" alt="Sistemas operativos. Procesos, señales, hilos POSIX, mutex y semáforos." width="418"></picture></a>
+<a href="https://github.com/EnriqueB938/PAS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-administracion-oscuro.svg"><img src="assets/tarjeta-administracion-claro.svg" alt="Administración de sistemas. Scripts para automatizar tareas y analizar texto y registros." width="418"></picture></a>
+<a href="https://github.com/EnriqueB938/BD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-bases-de-datos-oscuro.svg"><img src="assets/tarjeta-bases-de-datos-claro.svg" alt="Bases de datos. Consultas y bloques PL/SQL sobre un sistema de encuestas electorales." width="418"></picture></a>
+</p>
 
 ### FutAnalists
 
@@ -20,8 +29,6 @@ Aplicación de escritorio para Windows que ayuda a preparar partidos de La Liga:
 - **Pizarra táctica en 3D** y editor para dibujar sobre vídeos de partidos.
 - **Pruebas automáticas** y generación del ejecutable con GitHub Actions en cada cambio.
 
-`Python` `SQLite` `JavaScript` `Three.js` `GitHub Actions`
-
 ### [Smart-Fridge-NFC](https://github.com/EnriqueB938/Smart-Fridge-NFC)
 
 Lista de la compra compartida que se abre al acercar el móvil a una etiqueta NFC en el frigorífico. Sustituye a una aplicación que exigía iniciar sesión y no sincronizaba entre los miembros de la casa.
@@ -30,24 +37,12 @@ Lista de la compra compartida que se abre al acercar el móvil a una etiqueta NF
 - Migración de los datos de la aplicación anterior con Bash y SQLite.
 - Interfaz pensada para usarse con una sola mano en el supermercado.
 
-`NFC` `AppSheet` `Google Sheets` `SQLite` `Bash`
-
 ### [API de temporizadores para ARM7](https://github.com/EnriqueB938/Practicas-SE)
 
 Práctica de sistemas empotrados sobre el microcontrolador LPC2378. A partir del código de la asignatura, la gestión del tiempo pasa a un módulo propio, probado en la placa.
 
 - API en C para iniciar, parar y reiniciar el temporizador, con códigos de error.
 - Interrupciones externas y de temporizador, y salida por puerto serie.
-
-`C` `ARM7` `Interrupciones` `UART` `Make` `OpenOCD`
-
-### Fundamentos de ingeniería
-
-| Repositorio | Qué contiene |
-| :-- | :-- |
-| [Sistemas operativos](https://github.com/EnriqueB938/SO) | Procesos, señales, hilos POSIX, mutex y semáforos en C |
-| [Administración de sistemas](https://github.com/EnriqueB938/PAS) | Scripts de Bash para gestionar ficheros y analizar texto y registros |
-| [Bases de datos](https://github.com/EnriqueB938/BD) | Consultas SQL con agregación y subconsultas, y bloques PL/SQL con cursores |
 
 ## Qué aporto
 
@@ -68,6 +63,12 @@ Práctica de sistemas empotrados sobre el microcontrolador LPC2378. A partir del
 | **Datos** | ![SQLite](https://img.shields.io/badge/SQLite-24364B?style=flat-square&logo=sqlite&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-24364B?style=flat-square&logo=googlesheets&logoColor=white) ![AppSheet](https://img.shields.io/badge/AppSheet-24364B?style=flat-square) |
 | **Herramientas** | ![Git](https://img.shields.io/badge/Git-24364B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24364B?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-24364B?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24364B?style=flat-square&logo=githubactions&logoColor=white) ![Make](https://img.shields.io/badge/Make-24364B?style=flat-square) ![OpenOCD](https://img.shields.io/badge/OpenOCD-24364B?style=flat-square) |
 | **En formación** | ![AWS](https://img.shields.io/badge/AWS-24364B?style=flat-square) ![Cisco](https://img.shields.io/badge/Cisco-24364B?style=flat-square&logo=cisco&logoColor=white) |
+
+## Actividad
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/actividad-oscuro.svg"><img src="assets/actividad-claro.svg" alt="Calendario de contribuciones en GitHub durante el último año" width="100%"></picture>
+</p>
 
 ## Formación
 
