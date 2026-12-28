@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 190" role="img" aria-labelledby="t">
+<title id="t">Refugio de animales. Aplicación web y API REST para gestionar un refugio, en equipo.</title>
+<rect x="1" y="1" width="498" height="188" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="28" y="49" font-size="25" font-weight="700" fill="#14202E">Refugio de animales</text><path d="M458 34h12v12M470 34l-14 14" fill="none" stroke="#526070" stroke-width="2"/>
+<g font-size="18.5" fill="#526070"><text x="28" y="85">Aplicación web y API REST para</text><text x="28" y="111">gestionar un refugio, en equipo.</text></g><rect x="28" y="138" width="61" height="28" rx="6" fill="#E3EDF8"/><text x="58" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">Java</text><rect x="96.8" y="138" width="125" height="28" rx="6" fill="#E3EDF8"/><text x="159" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">Spring Boot</text><rect x="230.0" y="138" width="70" height="28" rx="6" fill="#E3EDF8"/><text x="265" y="157" text-anchor="middle" font-size="15" font-weight="600" fill="#0B5CAD">MySQL</text></g>
+</svg>
