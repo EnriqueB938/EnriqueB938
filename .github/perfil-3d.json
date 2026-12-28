@@ -1,0 +1,26 @@
+[
+  {
+    "type": "normal",
+    "fileName": "contribuciones-claro.svg",
+    "backgroundColor": "#F6F8FA",
+    "foregroundColor": "#14202E",
+    "strongColor": "#0B5CAD",
+    "weakColor": "#526070",
+    "radarColor": "#0B5CAD",
+    "growingAnimation": true,
+    "contribColors": ["#E3E8EE", "#A9CBEC", "#67A3DB", "#2C7AC4", "#0B4A8C"],
+    "l10n": { "commit": "Commits", "repo": "Repositorios", "review": "Revisiones", "pullreq": "Pull requests", "issue": "Incidencias", "contrib": "contribuciones" }
+  },
+  {
+    "type": "normal",
+    "fileName": "contribuciones-oscuro.svg",
+    "backgroundColor": "#0F1722",
+    "foregroundColor": "#F0F4F8",
+    "strongColor": "#6CB6FF",
+    "weakColor": "#9AA8B8",
+    "radarColor": "#6CB6FF",
+    "growingAnimation": true,
+    "contribColors": ["#1E2A38", "#1F4E7E", "#2C75B8", "#4A9AE6", "#9CD0FF"],
+    "l10n": { "commit": "Commits", "repo": "Repositorios", "review": "Revisiones", "pullreq": "Pull requests", "issue": "Incidencias", "contrib": "contribuciones" }
+  }
+]
